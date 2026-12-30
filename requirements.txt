@@ -1,0 +1,8 @@
+playwright>=1.44
+pytest>=8.0
+pytest-playwright>=0.5
+pytest-html>=4.1
+pytest-xdist>=3.5
+python-dotenv>=1.0
+behave>=1.2.6
+requests>=2.32
